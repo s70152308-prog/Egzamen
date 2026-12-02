@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Клиникаи «Шифо»</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Менюи чап -->
+  <aside class="side">
+    <div class="brand">✚ <span>Шифо</span><small>Клиника</small></div>
+    <nav id="nav"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+
+  <!-- Қисми рост -->
+  <div class="main">
+    <div class="topbar">
+      <h1 id="title"></h1>
+      <span class="badge" id="badge"></span>
+    </div>
+    <div id="view" class="view"></div>
+  </div>
+
+  <!-- Равзанаи иловагӣ (modal) -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box">
+      <h3 id="mTitle"></h3>
+      <div id="mBody"></div>
+      <div class="modal-btns">
+        <button class="btn sec" id="mCancel">Бекор кардан</button>
+        <button class="btn" id="mSave">Нигоҳ доштан</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
